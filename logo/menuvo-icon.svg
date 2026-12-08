@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="menuvo-icon-title">
+  <title id="menuvo-icon-title">Menuvo icon</title>
+  <g fill="none" stroke="#1F2937" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 30V16A8 8 0 0 1 16 8H30"/>
+    <path d="M70 8H84A8 8 0 0 1 92 16V30"/>
+    <path d="M92 70V84A8 8 0 0 1 84 92H70"/>
+    <path d="M30 92H16A8 8 0 0 1 8 84V70"/>
+  </g>
+  <circle cx="50" cy="50" r="23" fill="#F97316"/>
+  <circle cx="50" cy="50" r="13" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+</svg>
